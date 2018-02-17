@@ -21,7 +21,7 @@ For security reasons, please made a backup of your wallet.dat before start
 
 # Linux daemon
 
-* [Install it](https://github.com/1MCCoin/1MCCoin/wiki/Linux-Install) , sync and follow this commands
+* [Install it](https://github.com/1MillionCoin/1MillionCoin/wiki/Linux-daemon-install) , sync and follow this commands
 * `./1millioncoind masternode genkey` (Copy the response)
 * `./1millioncoind getaccountaddress MN` (To create a new address for the MasterNode)
 * Transfer 10000 1MC to the address created on previous step and, and wait for 20 confirmations
