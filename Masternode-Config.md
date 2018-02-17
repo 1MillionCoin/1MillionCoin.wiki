@@ -57,10 +57,10 @@ For security reasons, please made a backup of your wallet.dat before start
 * Get a VPS from a provider like [DigitalOcean](https://m.do.co/c/27844ae8c478), [Vultur](https://www.vultr.com/?ref=7311163), [Amazon AWS](https://aws.amazon.com/es/), etc. 
    - Recommended VPS size at least 1gb RAM 
    - **It must be Ubuntu 16.04 (Xenial)**
-* Log into your VPS and [install the 1MC daemon following this guide](https://github.com/1MCCoin/1MCCoin/wiki/Linux-Install)
+* Log into your VPS and [install the 1MC daemon following this guide](https://github.com/1MillionCoin/1MillionCoin/wiki/Linux-daemon-install)
 * Wait for Synchronize it
 * Stop the wallet with `./1millioncoind stop`
-* Edit the config with `nano ~/.1MCCoin/1MillionCoin.conf` and the same config than your local wallet 
+* Edit the config with `nano ~/.1MC/1MillionCoin.conf` and the same config than your local wallet 
 * Open the port on your router/firewall
 * Start the wallet with `./1millioncoind`
 * Start the Masternode with `./1millioncoind masternode start` you will get _masternode started remotely_ response
