@@ -9,7 +9,7 @@ For security reasons, please made a backup of your wallet.dat before start
 * In the Alias field, write any name your MasterNode.
 * In the Address field, your external IP address : port P2P (default 11110) click OK.
 * Open the port on your router/firewall
-* Click _Copy address_ button and Send to the address 10000 MNB exactly, and wait for 20 confirmations
+* Click _Copy address_ button and Send to the address 10000 1MC exactly, and wait for 20 confirmations
 * Click button “Get Config” and copy the contents.
 * Create or Edit a file named 1MillionCoin.conf inside this folder
   * Windows: `C:\Users\<YOUR_USER>\Appdata\Roaming\1MC`
@@ -24,7 +24,7 @@ For security reasons, please made a backup of your wallet.dat before start
 * [Install it](https://github.com/1MCCoin/1MCCoin/wiki/Linux-Install) , sync and follow this commands
 * `./1millioncoind masternode genkey` (Copy the response)
 * `./1millioncoind getaccountaddress MN` (To create a new address for the MasterNode)
-* Transfer 30.000 MNB to the address created on previous step and, and wait for 20 confirmations
+* Transfer 10000 1MC to the address created on previous step and, and wait for 20 confirmations
 * `./1millioncoind masternode outputs`
 * Stop the wallet with `./1millioncoind stop`
 * Edit the config with `nano ~/.1MC/1MillionCoin.conf` and add your parameters [like this example](https://github.com/1MillionCoin/1MillionCoin/blob/master/examples/1MillionCoin.conf)
@@ -41,7 +41,7 @@ For security reasons, please made a backup of your wallet.dat before start
 * Click on _Create..._ button
 * In the Alias field, write any name your MasterNode.
 * In the Address field, VPS IP address : port P2P (default 11110) click OK.
-* Click _Copy address_ button and Send to the address 10000 MNB exactly, and wait for 20 confirmations
+* Click _Copy address_ button and Send to the address 10000 1MC exactly, and wait for 20 confirmations
 * Click button “Get Config” and copy the contents.
 * Create or Edit a file named 1MillionCoin.conf inside this folder
   * Windows: `C:\Users\<YOUR_USER>\Appdata\Roaming\1MC`
